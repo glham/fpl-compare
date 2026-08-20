@@ -1,0 +1,21 @@
+final_position,team,played,gf,ga,points,gd,possession_pct,league_half
+1,Arsenal,38,71,27,85,44,56.4,Top 10
+2,Man City,38,77,35,78,42,60.6,Top 10
+3,Man Utd,38,69,50,71,19,51.9,Top 10
+4,Aston Villa,38,56,49,65,7,53.7,Top 10
+5,Liverpool,38,63,53,60,10,59.3,Top 10
+6,Bournemouth,38,58,54,57,4,50.1,Top 10
+7,Sunderland,38,42,48,54,-6,44.9,Top 10
+8,Brighton,38,52,46,53,6,54.0,Top 10
+9,Brentford,38,55,52,53,3,47.4,Top 10
+10,Chelsea,38,58,52,52,6,57.7,Top 10
+11,Fulham,38,47,51,52,-4,51.7,Bottom 10
+12,Newcastle,38,53,55,49,-2,52.4,Bottom 10
+13,Everton,38,47,50,49,-3,43.7,Bottom 10
+14,Leeds,38,49,56,47,-7,45.7,Bottom 10
+15,Crystal Palace,38,41,51,45,-10,45.9,Bottom 10
+16,Nott'm Forest,38,48,51,44,-3,46.7,Bottom 10
+17,Spurs,38,48,57,41,-9,50.4,Bottom 10
+18,West Ham,38,46,65,39,-19,42.6,Bottom 10
+19,Burnley,38,38,75,22,-37,42.3,Bottom 10
+20,Wolves,38,27,68,20,-41,42.6,Bottom 10
